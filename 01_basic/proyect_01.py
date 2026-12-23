@@ -1,0 +1,1 @@
+print("Nombre Cerveza:\n\t "+ '"'+(input("Ingrese su nombre: ")+input("Ingrese su color favorito: "))+'"')
